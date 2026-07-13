@@ -1,0 +1,19 @@
+{
+  "num": 9,
+  "title": "Smart Sitting Posture Notifier",
+  "concept": "Pose estimation basics",
+  "summary": "Warn when sitting posture looks slumped vs upright using simple body-box clues.",
+  "kind": "vision_class",
+  "labels": [
+    "upright",
+    "slumped"
+  ],
+  "demo_map": {
+    "upright": "GOOD posture",
+    "slumped": "FIX posture alarm"
+  },
+  "range": [
+    1,
+    9
+  ]
+}
